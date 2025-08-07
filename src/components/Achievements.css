@@ -1,0 +1,145 @@
+.achievements-section {
+  padding: 60px 20px;
+  background: #fff;
+  text-align: center;
+}
+.achievements-section h2{
+     font-size: 36px;
+  margin-bottom: 30px;
+  color: #222;
+}
+
+.scroll-buttons {
+  margin-bottom: 20px;
+}
+
+.scroll-buttons button {
+  background-color: #444;
+  color: white;
+  border: none;
+  font-size: 24px;
+  padding: 10px 15px;
+  margin: 0 10px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.achievements-container {
+  display: flex;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  gap: 20px;
+  padding: 10px;
+}
+
+.achievement-card {
+  flex: 0 0 auto;
+  background-color: white;
+  padding: 20px;
+  width: 300px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: left;
+}
+
+.achievement-logo {
+  width: 50px;
+  height: 50px;
+  margin-bottom: 10px;
+}
+
+.achievement-card h3 {
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.achievement-card p {
+  font-size: 14px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.skill {
+  background-color: #e0e0e0;
+  color: #333;
+  font-size: 12px;
+  padding: 5px 10px;
+  border-radius: 20px;
+}
+.scroll-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.scroll-button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: #444;
+  color: white;
+  border: none;
+  font-size: 24px;
+  padding: 10px;
+  border-radius: 50%;
+  z-index: 10;
+  cursor: pointer;
+}
+
+.scroll-button.left {
+  left: -10px;
+}
+
+.scroll-button.right {
+  right: -10px;
+}
+
+.achievements-container {
+  display: flex;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  gap: 20px;
+  padding: 20px;
+  width: 100%;
+}
+
+.skills {
+  margin-top: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.skill {
+  background-color: #e0f7fa;
+  color: #00796b;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  transition: background-color 0.3s ease;
+}
+
+.skill:hover {
+  background-color: #b2ebf2;
+  color: #004d40;
+}
+.description-list {
+  margin: 10px 0;
+  padding-left: 18px;
+  font-size: 14px;
+  color: #444;
+  line-height: 1.4;
+}
+
+.description-list li {
+  margin-bottom: 6px;
+  list-style-type: disc;
+}
